@@ -48,7 +48,3 @@ Open to selective freelance projects. Reach out through GitHub.
 <p align="center">
   <a href="https://github.com/bharatchhatre"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
-
-<div align="center">
-<sub>Made with care ✨</sub>
-</div>

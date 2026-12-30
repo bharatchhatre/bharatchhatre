@@ -38,6 +38,7 @@
 - 🔌 **APIs and back-ends:** clean, documented REST services in Node.js and Go
 - ☁️ **Cloud and DevOps:** AWS setup, Docker and Kubernetes deployments, and automated pipelines with GitHub Actions
 - 🔄 **Modernising existing systems:** performance fixes, refactoring and moving legacy code to containers
+- 🤖 **AI integration:** adding LLM-powered features (chat assistants, document analysis, content generation and automation) into existing web apps and back-ends
 - 📋 **Delivery and team coaching:** Scrum setup, sprint planning and agile process guidance as a Certified ScrumMaster
 
 Open to selective freelance projects. Reach out through GitHub.

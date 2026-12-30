@@ -32,11 +32,15 @@
   <img src="https://img.shields.io/badge/Scrum-0A66C2?style=for-the-badge&logo=scrumalliance&logoColor=white"/>
 </p>
 
-### 📊 GitHub stats
+### 💼 What I can build for you
 
-<p align="center">
-  <img width="860" alt="Bharat's GitHub stats" src="./assets/stats.svg"/>
-</p>
+- 🌐 **Web applications:** dashboards, admin panels and customer portals with Laravel, PHP and React
+- 🔌 **APIs and back-ends:** clean, documented REST services in Node.js and Go
+- ☁️ **Cloud and DevOps:** AWS setup, Docker and Kubernetes deployments, and automated pipelines with GitHub Actions
+- 🔄 **Modernising existing systems:** performance fixes, refactoring and moving legacy code to containers
+- 📋 **Delivery and team coaching:** Scrum setup, sprint planning and agile process guidance as a Certified ScrumMaster
+
+Open to selective freelance projects. Reach out through GitHub.
 
 ### 📫 Connect
 
@@ -45,5 +49,5 @@
 </p>
 
 <div align="center">
-<sub>Last refreshed automatically · Made with care ✨</sub>
+<sub>Made with care ✨</sub>
 </div>

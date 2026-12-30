@@ -35,11 +35,7 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="180" alt="Bharat's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=bharatchhatre&show_icons=true&theme=tokyonight&hide_border=true&count_private=false"/>
-  <img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharatchhatre&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-<p align="center">
-  <img alt="Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=bharatchhatre&theme=tokyonight&hide_border=true"/>
+  <img width="860" alt="Bharat's GitHub stats" src="./assets/stats.svg"/>
 </p>
 
 ### 📫 Connect
